@@ -1,1 +1,29 @@
-/* You can add global styles to this file, and also import other style files */
+/* moje farby */
+:root {
+  --pl-bg: #101114;
+  --pl-surface: #1b1d23;
+  --pl-surface-hover: #23262e;
+  --pl-border: #2c2f38;
+  --pl-text: #e6e7eb;
+  --pl-muted: #9096a3;
+  --pl-primary: #7357ff;
+  --pl-success: #20c997;
+  --pl-warning: #f59f00;
+  --pl-danger: #fa5252;
+  --pl-radius: 14px;
+}
+
+/* farby pre material komponenty */
+html {
+  --mat-sys-surface: var(--pl-bg);
+  --mat-sys-surface-container: var(--pl-surface);
+  --mat-sys-surface-container-low: var(--pl-surface);
+  --mat-sys-surface-container-high: var(--pl-surface-hover);
+  --mat-sys-on-surface: var(--pl-text);
+  --mat-sys-on-surface-variant: var(--pl-muted);
+  --mat-sys-primary: var(--pl-primary);
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-error: var(--pl-danger);
+  --mat-sys-outline: var(--pl-border);
+  --mat-sys-outline-variant: var(--pl-border);
+}
