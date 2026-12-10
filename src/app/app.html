@@ -1,3 +1,13 @@
-<h1>{{ title() }}</h1>
+<mat-sidenav-container class="layout">
+  <mat-sidenav class="sidenav" mode="side" [opened]="menuOpen()">
+    <app-sidebar />
+  </mat-sidenav>
 
-<router-outlet />
+  <mat-sidenav-content>
+    <app-header (menuClicked)="toggleMenu()" />
+
+    <main>
+      <router-outlet />
+    </main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

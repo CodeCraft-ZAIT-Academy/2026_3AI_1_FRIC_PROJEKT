@@ -1,0 +1,10 @@
+.header {
+  gap: 12px;
+  background: var(--pl-bg);
+  border-bottom: 1px solid var(--pl-border);
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--pl-muted);
+}

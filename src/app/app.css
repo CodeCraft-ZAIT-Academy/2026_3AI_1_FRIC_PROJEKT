@@ -1,0 +1,14 @@
+.layout {
+  height: 100vh;
+  background: var(--pl-bg);
+}
+
+.sidenav {
+  width: 250px;
+  background: var(--pl-surface);
+  border-right: 1px solid var(--pl-border);
+}
+
+main {
+  padding: 32px;
+}

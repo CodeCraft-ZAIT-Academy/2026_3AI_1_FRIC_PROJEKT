@@ -1,0 +1,14 @@
+<div class="logo">
+  <mat-icon>stadia_controller</mat-icon>
+  <span>Playora</span>
+</div>
+
+<!-- @req P19 – odkazy so zvýraznením aktívnej stránky -->
+<nav>
+  @for (item of navItems; track item.link) {
+    <a class="nav-link" [routerLink]="item.link" routerLinkActive="active">
+      <mat-icon>{{ item.icon }}</mat-icon>
+      <span>{{ item.label }}</span>
+    </a>
+  }
+</nav>
