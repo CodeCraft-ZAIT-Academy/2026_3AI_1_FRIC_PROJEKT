@@ -1,0 +1,170 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "The Witcher 3: Wild Hunt",
+      "description": "Rozsiahle fantasy RPG, v ktorom ako lovec monštier Geralt hľadáš svoju adoptívnu dcéru.",
+      "genre": "RPG",
+      "releaseYear": 2015,
+      "developer": "CD Projekt Red",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 4.9,
+      "image": "images/games/witcher-3.svg"
+    },
+    {
+      "id": 2,
+      "title": "Cyberpunk 2077",
+      "description": "Akčné RPG z otvoreného sveta odohrávajúce sa vo futuristickom meste Night City.",
+      "genre": "RPG",
+      "releaseYear": 2020,
+      "developer": "CD Projekt Red",
+      "platforms": ["PC", "PlayStation", "Xbox"],
+      "rating": 4.3,
+      "image": "images/games/cyberpunk-2077.svg"
+    },
+    {
+      "id": 3,
+      "title": "Elden Ring",
+      "description": "Náročná akčná hra v otvorenom svete plnom tajomstiev a silných nepriateľov.",
+      "genre": "Akčná",
+      "releaseYear": 2022,
+      "developer": "FromSoftware",
+      "platforms": ["PC", "PlayStation", "Xbox"],
+      "rating": 4.8,
+      "image": "images/games/elden-ring.svg"
+    },
+    {
+      "id": 4,
+      "title": "Minecraft",
+      "description": "Sandboxová hra o ťažbe surovín, stavaní a prežití vo svete z kociek.",
+      "genre": "Sandbox",
+      "releaseYear": 2011,
+      "developer": "Mojang Studios",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 4.6,
+      "image": "images/games/minecraft.svg"
+    },
+    {
+      "id": 5,
+      "title": "Red Dead Redemption 2",
+      "description": "Westernový príbeh o gangu psancov na konci éry Divokého západu.",
+      "genre": "Adventúra",
+      "releaseYear": 2018,
+      "developer": "Rockstar Games",
+      "platforms": ["PC", "PlayStation", "Xbox"],
+      "rating": 4.8,
+      "image": "images/games/red-dead-redemption-2.svg"
+    },
+    {
+      "id": 6,
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "description": "Dobrodružstvo v krajine Hyrule s voľnosťou pri skúmaní a stavaní vlastných strojov.",
+      "genre": "Adventúra",
+      "releaseYear": 2023,
+      "developer": "Nintendo",
+      "platforms": ["Nintendo Switch"],
+      "rating": 4.9,
+      "image": "images/games/zelda-totk.svg"
+    },
+    {
+      "id": 7,
+      "title": "Civilization VI",
+      "description": "Ťahová stratégia, v ktorej budujete civilizáciu od doby kamennej až po vesmírny vek.",
+      "genre": "Strategická",
+      "releaseYear": 2016,
+      "developer": "Firaxis Games",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 4.4,
+      "image": "images/games/civilization-6.svg"
+    },
+    {
+      "id": 8,
+      "title": "EA Sports FC 25",
+      "description": "Futbalová simulácia s licencovanými ligami, klubmi a hráčmi.",
+      "genre": "Športová",
+      "releaseYear": 2024,
+      "developer": "EA Vancouver",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 3.6,
+      "image": "images/games/ea-fc-25.svg"
+    },
+    {
+      "id": 9,
+      "title": "Stardew Valley",
+      "description": "Pokojná simulácia farmárčenia, rybárčenia a života v malom mestečku.",
+      "genre": "Simulátor",
+      "releaseYear": 2016,
+      "developer": "ConcernedApe",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 4.7,
+      "image": "images/games/stardew-valley.svg"
+    },
+    {
+      "id": 10,
+      "title": "Hollow Knight",
+      "description": "Atmosférická 2D akčná plošinovka v podzemnom kráľovstve hmyzu.",
+      "genre": "Akčná",
+      "releaseYear": 2017,
+      "developer": "Team Cherry",
+      "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+      "rating": 4.7,
+      "image": "images/games/hollow-knight.svg"
+    },
+    {
+      "id": 11,
+      "title": "Counter-Strike 2",
+      "description": "Súťažná tímová strieľačka, v ktorej proti sebe stoja teroristi a protiteroristi.",
+      "genre": "Strieľačka",
+      "releaseYear": 2023,
+      "developer": "Valve",
+      "platforms": ["PC"],
+      "rating": 4.1,
+      "image": "images/games/counter-strike-2.svg"
+    },
+    {
+      "id": 12,
+      "title": "Forza Horizon 5",
+      "description": "Pretekárska hra v otvorenom svete Mexika s obrovským výberom áut.",
+      "genre": "Pretekárska",
+      "releaseYear": 2021,
+      "developer": "Playground Games",
+      "platforms": ["PC", "Xbox"],
+      "rating": 4.6,
+      "image": "images/games/forza-horizon-5.svg"
+    }
+  ],
+  "userGames": [
+    {
+      "id": 1,
+      "gameId": 1,
+      "status": "completed",
+      "personalRating": 5,
+      "hoursPlayed": 120,
+      "addedAt": "2026-09-02"
+    },
+    {
+      "id": 2,
+      "gameId": 4,
+      "status": "playing",
+      "personalRating": 4,
+      "hoursPlayed": 340,
+      "addedAt": "2026-09-15"
+    },
+    {
+      "id": 3,
+      "gameId": 10,
+      "status": "paused",
+      "personalRating": 4,
+      "hoursPlayed": 18,
+      "addedAt": "2026-10-20"
+    },
+    {
+      "id": 4,
+      "gameId": 2,
+      "status": "playing",
+      "personalRating": 4,
+      "hoursPlayed": 42,
+      "addedAt": "2026-11-27"
+    }
+  ]
+}
