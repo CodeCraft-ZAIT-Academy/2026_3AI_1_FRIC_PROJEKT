@@ -1,1 +1,22 @@
 <h1>Hry</h1>
+
+<!-- @req P22 – stav načítavania a chyby -->
+@if (loading()) {
+  <p class="info">Načítavam hry…</p>
+} @else if (loadError()) {
+  <div class="error">
+    <p>{{ loadError() }}</p>
+    <button matButton="filled" (click)="reload()">Skúsiť znova</button>
+  </div>
+} @else {
+  <ul class="game-list">
+    @for (game of games(); track game.id) {
+      <li>
+        <strong>{{ game.title }}</strong>
+        <span>{{ game.genre }} · {{ game.releaseYear }}</span>
+      </li>
+    } @empty {
+      <li class="info">V katalógu zatiaľ nie sú žiadne hry.</li>
+    }
+  </ul>
+}

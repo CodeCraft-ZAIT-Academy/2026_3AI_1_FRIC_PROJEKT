@@ -1,0 +1,30 @@
+.info {
+  color: var(--pl-muted);
+}
+
+.error {
+  padding: 16px 20px;
+  border-radius: var(--pl-radius);
+  border-left: 4px solid var(--pl-danger);
+  background: var(--pl-surface);
+}
+
+.game-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.game-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--pl-surface);
+}
+
+.game-list span {
+  color: var(--pl-muted);
+}
