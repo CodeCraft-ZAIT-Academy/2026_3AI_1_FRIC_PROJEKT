@@ -9,6 +9,18 @@
   background: var(--pl-surface);
 }
 
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.search {
+  flex: 1;
+  min-width: 260px;
+}
+
 .game-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
