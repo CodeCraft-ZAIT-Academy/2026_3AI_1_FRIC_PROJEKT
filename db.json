@@ -9,7 +9,7 @@
       "developer": "CD Projekt Red",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
       "rating": 4.9,
-      "image": "images/games/witcher-3.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg"
     },
     {
       "id": 2,
@@ -20,7 +20,7 @@
       "developer": "CD Projekt Red",
       "platforms": ["PC", "PlayStation", "Xbox"],
       "rating": 4.3,
-      "image": "images/games/cyberpunk-2077.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg"
     },
     {
       "id": 3,
@@ -31,18 +31,18 @@
       "developer": "FromSoftware",
       "platforms": ["PC", "PlayStation", "Xbox"],
       "rating": 4.8,
-      "image": "images/games/elden-ring.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
     },
     {
       "id": 4,
-      "title": "Minecraft",
-      "description": "Sandboxová hra o ťažbe surovín, stavaní a prežití vo svete z kociek.",
+      "title": "Terraria",
+      "description": "2D sandboxová hra o kopaní, stavaní, boji s bossmi a skúmaní náhodne vytvoreného sveta.",
       "genre": "Sandbox",
       "releaseYear": 2011,
-      "developer": "Mojang Studios",
+      "developer": "Re-Logic",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
-      "rating": 4.6,
-      "image": "images/games/minecraft.svg"
+      "rating": 4.7,
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/105600/header.jpg"
     },
     {
       "id": 5,
@@ -53,18 +53,18 @@
       "developer": "Rockstar Games",
       "platforms": ["PC", "PlayStation", "Xbox"],
       "rating": 4.8,
-      "image": "images/games/red-dead-redemption-2.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg"
     },
     {
       "id": 6,
-      "title": "The Legend of Zelda: Tears of the Kingdom",
-      "description": "Dobrodružstvo v krajine Hyrule s voľnosťou pri skúmaní a stavaní vlastných strojov.",
-      "genre": "Adventúra",
+      "title": "Baldur's Gate 3",
+      "description": "Príbehové RPG podľa pravidiel Dungeons & Dragons s ťahovými súbojmi a množstvom volieb.",
+      "genre": "RPG",
       "releaseYear": 2023,
-      "developer": "Nintendo",
-      "platforms": ["Nintendo Switch"],
+      "developer": "Larian Studios",
+      "platforms": ["PC", "PlayStation", "Xbox"],
       "rating": 4.9,
-      "image": "images/games/zelda-totk.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
     },
     {
       "id": 7,
@@ -75,7 +75,7 @@
       "developer": "Firaxis Games",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
       "rating": 4.4,
-      "image": "images/games/civilization-6.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg"
     },
     {
       "id": 8,
@@ -86,7 +86,7 @@
       "developer": "EA Vancouver",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
       "rating": 3.6,
-      "image": "images/games/ea-fc-25.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/2669320/header.jpg"
     },
     {
       "id": 9,
@@ -97,7 +97,7 @@
       "developer": "ConcernedApe",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
       "rating": 4.7,
-      "image": "images/games/stardew-valley.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg"
     },
     {
       "id": 10,
@@ -108,7 +108,7 @@
       "developer": "Team Cherry",
       "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
       "rating": 4.7,
-      "image": "images/games/hollow-knight.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg"
     },
     {
       "id": 11,
@@ -119,7 +119,7 @@
       "developer": "Valve",
       "platforms": ["PC"],
       "rating": 4.1,
-      "image": "images/games/counter-strike-2.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg"
     },
     {
       "id": 12,
@@ -130,7 +130,7 @@
       "developer": "Playground Games",
       "platforms": ["PC", "Xbox"],
       "rating": 4.6,
-      "image": "images/games/forza-horizon-5.svg"
+      "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg"
     }
   ],
   "userGames": [

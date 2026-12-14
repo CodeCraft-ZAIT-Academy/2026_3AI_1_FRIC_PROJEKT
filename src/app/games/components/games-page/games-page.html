@@ -9,14 +9,11 @@
     <button matButton="filled" (click)="reload()">Skúsiť znova</button>
   </div>
 } @else {
-  <ul class="game-list">
+  <div class="game-grid">
     @for (game of games(); track game.id) {
-      <li>
-        <strong>{{ game.title }}</strong>
-        <span>{{ game.genre }} · {{ game.releaseYear }}</span>
-      </li>
+      <app-game-card [game]="game" />
     } @empty {
-      <li class="info">V katalógu zatiaľ nie sú žiadne hry.</li>
+      <p class="info">V katalógu zatiaľ nie sú žiadne hry.</p>
     }
-  </ul>
+  </div>
 }

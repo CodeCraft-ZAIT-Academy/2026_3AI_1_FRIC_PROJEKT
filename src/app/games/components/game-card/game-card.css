@@ -1,0 +1,68 @@
+.card-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.game-card {
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--pl-radius);
+  background: var(--pl-surface);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* obrázky zo Steamu sú 460 x 215 */
+img {
+  aspect-ratio: 460 / 215;
+  object-fit: cover;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.genre {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--pl-primary);
+  text-transform: uppercase;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--pl-muted);
+  font-weight: 600;
+}
+
+.rating mat-icon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+
+/* vysoké hodnotenie */
+.rating.top-rated {
+  color: var(--pl-warning);
+}
+
+h3 {
+  margin: 8px 0 4px;
+  font-size: 18px;
+}
+
+.developer {
+  margin: 0 0 12px;
+  color: var(--pl-muted);
+}
