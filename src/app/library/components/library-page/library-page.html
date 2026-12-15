@@ -1,1 +1,49 @@
 <h1>Moja knižnica</h1>
+
+<!-- @req P22 – stav načítavania a chyby -->
+@if (loading()) {
+  <p class="info">Načítavam knižnicu…</p>
+} @else if (loadError()) {
+  <div class="error">
+    <p>{{ loadError() }}</p>
+    <button matButton="filled" (click)="reload()">Skúsiť znova</button>
+  </div>
+} @else {
+  <p class="info">Hier v knižnici: {{ libraryGames().length }}</p>
+
+  <div class="library-list">
+    @for (item of libraryGames(); track item.userGame.id) {
+      <article class="library-item">
+        <img [src]="item.game.image" [alt]="item.game.title" />
+
+        <div class="main">
+          <a class="title" [routerLink]="['/games', item.game.id]">{{ item.game.title }}</a>
+          <span class="genre">{{ item.game.genre }}</span>
+          <span class="added">Pridané {{ item.userGame.addedAt | date: 'd. M. yyyy' }}</span>
+        </div>
+
+        <!-- @req P8, P10 – text a farba podľa stavu hry -->
+        <span class="status" [class]="item.userGame.status">
+          @switch (item.userGame.status) {
+            @case ('playing') { Hrám }
+            @case ('completed') { Dohrané }
+            @case ('paused') { Pozastavené }
+          }
+        </span>
+
+        <span class="stars">
+          @for (star of stars; track star) {
+            <mat-icon [class.filled]="star <= item.userGame.personalRating">star</mat-icon>
+          }
+        </span>
+
+        <span class="hours">{{ item.userGame.hoursPlayed }} h</span>
+      </article>
+    } @empty {
+      <div class="empty">
+        <p>V knižnici zatiaľ nemáš žiadne hry.</p>
+        <a matButton="filled" routerLink="/games">Prejsť na hry</a>
+      </div>
+    }
+  </div>
+}
