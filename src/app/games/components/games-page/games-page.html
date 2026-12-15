@@ -13,9 +13,9 @@
     <mat-form-field class="search">
       <mat-label>Hľadať podľa názvu alebo štúdia</mat-label>
       <mat-icon matPrefix>search</mat-icon>
-      <input matInput name="search" [ngModel]="searchText()" (ngModelChange)="searchText.set($event)" />
+      <input matInput name="search" [ngModel]="searchText()" (ngModelChange)="searchText.set($event); saveFilters()" />
       @if (searchText()) {
-        <button matIconButton matSuffix (click)="searchText.set('')">
+        <button matIconButton matSuffix (click)="searchText.set(''); saveFilters()">
           <mat-icon>close</mat-icon>
         </button>
       }
@@ -23,7 +23,7 @@
 
     <mat-form-field>
       <mat-label>Žáner</mat-label>
-      <mat-select name="genre" [ngModel]="genre()" (ngModelChange)="genre.set($event)">
+      <mat-select name="genre" [ngModel]="genre()" (ngModelChange)="genre.set($event); saveFilters()">
         <mat-option value="all">Všetky žánre</mat-option>
         @for (item of genres(); track item) {
           <mat-option [value]="item">{{ item }}</mat-option>
@@ -33,7 +33,7 @@
 
     <mat-form-field>
       <mat-label>Platforma</mat-label>
-      <mat-select name="platform" [ngModel]="platform()" (ngModelChange)="platform.set($event)">
+      <mat-select name="platform" [ngModel]="platform()" (ngModelChange)="platform.set($event); saveFilters()">
         <mat-option value="all">Všetky platformy</mat-option>
         @for (item of platforms(); track item) {
           <mat-option [value]="item">{{ item }}</mat-option>
@@ -43,7 +43,7 @@
 
     <mat-form-field>
       <mat-label>Zoradiť podľa</mat-label>
-      <mat-select name="sortBy" [ngModel]="sortBy()" (ngModelChange)="sortBy.set($event)">
+      <mat-select name="sortBy" [ngModel]="sortBy()" (ngModelChange)="sortBy.set($event); saveFilters()">
         <mat-option value="none">Bez zoradenia</mat-option>
         <mat-option value="title">Názvu (A – Z)</mat-option>
         <mat-option value="rating">Hodnotenia (najlepšie)</mat-option>

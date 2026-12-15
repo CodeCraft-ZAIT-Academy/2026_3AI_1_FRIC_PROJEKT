@@ -8,6 +8,14 @@ import { MatSelectModule } from '@angular/material/select';
 import { GameService } from '../../services/game.service';
 import { GameCard } from '../game-card/game-card';
 
+// čo sa ukladá do localStorage
+interface GameFilters {
+  searchText: string;
+  genre: string;
+  platform: string;
+  sortBy: string;
+}
+
 @Component({
   imports: [
     FormsModule,
@@ -29,11 +37,14 @@ export class GamesPage {
   readonly loading = this.gameService.loading;
   readonly loadError = this.gameService.loadError;
 
+  private readonly filtersKey = 'playoraFilters';
+  private readonly savedFilters = this.loadFilters();
+
   // filtre
-  readonly searchText = signal('');
-  readonly genre = signal('all');
-  readonly platform = signal('all');
-  readonly sortBy = signal('none');
+  readonly searchText = signal(this.savedFilters.searchText);
+  readonly genre = signal(this.savedFilters.genre);
+  readonly platform = signal(this.savedFilters.platform);
+  readonly sortBy = signal(this.savedFilters.sortBy);
 
   // @req P17 – žánre a platformy pre výber sa zoberú z hier
   readonly genres = computed(() => [...new Set(this.games().map((game) => game.genre))].sort());
@@ -72,9 +83,41 @@ export class GamesPage {
     this.genre.set('all');
     this.platform.set('all');
     this.sortBy.set('none');
+    this.saveFilters();
   }
 
   reload(): void {
     this.gameService.loadGames();
+  }
+
+  // @req P24 – filtre ostanú aj po obnovení stránky
+  saveFilters(): void {
+    const filters: GameFilters = {
+      searchText: this.searchText(),
+      genre: this.genre(),
+      platform: this.platform(),
+      sortBy: this.sortBy(),
+    };
+    localStorage.setItem(this.filtersKey, JSON.stringify(filters));
+  }
+
+  // @req P24 – prázdny alebo pokazený localStorage = predvolené filtre
+  private loadFilters(): GameFilters {
+    const defaults: GameFilters = { searchText: '', genre: 'all', platform: 'all', sortBy: 'none' };
+
+    const saved = localStorage.getItem(this.filtersKey);
+    if (!saved) return defaults;
+
+    try {
+      const data = JSON.parse(saved);
+      return {
+        searchText: typeof data.searchText === 'string' ? data.searchText : defaults.searchText,
+        genre: typeof data.genre === 'string' ? data.genre : defaults.genre,
+        platform: typeof data.platform === 'string' ? data.platform : defaults.platform,
+        sortBy: typeof data.sortBy === 'string' ? data.sortBy : defaults.sortBy,
+      };
+    } catch {
+      return defaults;
+    }
   }
 }
