@@ -21,6 +21,10 @@ export class GameService {
     this.loadGames();
   }
 
+  getGameById(id: number): Game | undefined {
+    return this.games().find((game) => game.id === id);
+  }
+
   loadGames(): void {
     this._loading.set(true);
     this._loadError.set('');

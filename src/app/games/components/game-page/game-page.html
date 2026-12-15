@@ -1,3 +1,45 @@
-<h1>Detail hry</h1>
+<a matButton routerLink="/games">
+  <mat-icon>arrow_back</mat-icon>
+  Späť na hry
+</a>
 
-<p>Hra číslo {{ id() }}</p>
+<!-- @req P22 – stav načítavania a chyby -->
+@if (loading()) {
+  <p class="info">Načítavam hru…</p>
+} @else if (loadError()) {
+  <p class="error">{{ loadError() }}</p>
+} @else {
+  @if (game(); as game) {
+    <article class="detail">
+      <img class="cover" [src]="game.image" [alt]="game.title" />
+
+      <div class="content">
+        <span class="genre">{{ game.genre }}</span>
+        <h1>{{ game.title }}</h1>
+
+        <p class="rating" [class.top-rated]="game.rating >= 4.5">
+          <mat-icon>star</mat-icon>
+          {{ game.rating }} / 5
+        </p>
+
+        <p class="description">{{ game.description }}</p>
+
+        <dl class="facts">
+          <dt>Štúdio</dt>
+          <dd>{{ game.developer }}</dd>
+          <dt>Rok vydania</dt>
+          <dd>{{ game.releaseYear }}</dd>
+        </dl>
+
+        <h3>Platformy</h3>
+        <mat-chip-set>
+          @for (platform of game.platforms; track platform) {
+            <mat-chip>{{ platform }}</mat-chip>
+          }
+        </mat-chip-set>
+      </div>
+    </article>
+  } @else {
+    <p class="info">Hra s číslom {{ id() }} v katalógu neexistuje.</p>
+  }
+}

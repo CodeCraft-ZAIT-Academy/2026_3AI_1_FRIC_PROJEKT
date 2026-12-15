@@ -1,4 +1,6 @@
+import { provideHttpClient } from '@angular/common/http';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { GamePage } from './game-page';
 
 describe('GamePage', () => {
@@ -8,6 +10,7 @@ describe('GamePage', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [GamePage],
+      providers: [provideHttpClient(), provideRouter([])],
     }).compileComponents();
 
     fixture = TestBed.createComponent(GamePage);
